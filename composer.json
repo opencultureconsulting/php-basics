@@ -49,7 +49,7 @@
         "phpunit/phpunit": "~11.5.58",
         "friendsofphp/php-cs-fixer": "~3.95.32",
         "squizlabs/php_codesniffer": "~4.0.4",
-        "vimeo/psalm": "~7.16.0"
+        "vimeo/psalm": "~7.22.1"
     },
     "autoload": {
         "psr-4": {
